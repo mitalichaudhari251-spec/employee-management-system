@@ -1,0 +1,23 @@
+.attendance-wrapper {
+  padding: 40px;
+  background: #f1f5f9;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.attendance-title {
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+.attendance-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.attendance-card h2 {
+  margin-bottom: 20px;
+  color: #334155;
+}

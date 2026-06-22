@@ -1,0 +1,48 @@
+.payroll-summary {
+  margin-top: 40px;
+}
+
+.payroll-summary h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.payroll-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.payroll-card {
+  flex: 1;
+  min-width: 220px;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  transition: 0.3s;
+}
+
+.payroll-card:hover {
+  transform: translateY(-5px);
+}
+
+.payroll-card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.payroll-card h3 {
+  font-size: 22px;
+}
+
+.total {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.paid {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+.pending {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}

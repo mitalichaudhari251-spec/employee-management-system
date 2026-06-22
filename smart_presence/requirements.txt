@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+pymongo
+numpy
+pandas
+opencv-contrib-python
+

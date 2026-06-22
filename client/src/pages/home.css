@@ -1,0 +1,251 @@
+/* GLOBAL CONTAINER (if not already defined) */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+body {
+  margin: 0;
+}
+
+.hero {
+  margin-bottom: 0;
+}
+/* HERO SECTION */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  padding: 60px 0;
+}
+
+/* BLUR GLOW EFFECTS */
+.hero-blur-1,
+.hero-blur-2 {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(180px);
+  opacity: 0.4;
+}
+
+.hero-blur-1 {
+  width: 400px;
+  height: 400px;
+  background: #2563eb;
+  top: -100px;
+  left: -100px;
+}
+
+.hero-blur-2 {
+  width: 500px;
+  height: 500px;
+  background: #10b981;
+  bottom: -150px;
+  right: -150px;
+}
+
+/* LAYOUT */
+.hero-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  z-index: 2;
+}
+
+/* LEFT CONTENT */
+.hero-content {
+  flex: 1;
+  margin-top: 70px;
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50px;
+  font-size: 14px;
+ 
+  margin-bottom: 20px;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.hero-content h1 {
+  font-size: 64px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.hero-content h1 span {
+  background: linear-gradient(90deg, #10b981, #2563eb);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+  margin: 25px 0;
+  color: #cbd5e1;
+  font-size: 18px;
+  max-width: 500px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.btn-primary {
+  padding: 12px 28px;
+  background: #2563eb;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+.btn-secondary {
+  padding: 12px 28px;
+  background: transparent;
+  border: 2px solid #2563eb;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #2563eb;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* STATS */
+.hero-stats {
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.hero-stats div {
+  border-left: 2px solid rgba(255,255,255,0.1);
+  padding-left: 20px;
+}
+
+/* RIGHT SIDE DASHBOARD */
+.hero-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+  margin-left: 110px;
+}
+
+.glass-dashboard {
+  width: 100%;
+  max-width: 450px;
+  backdrop-filter: blur(25px);
+  background: rgba(15,23,42,0.6);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 20px;
+  box-shadow: 
+    0 40px 80px rgba(0,0,0,0.6),
+    0 0 40px rgba(37,99,235,0.3);
+  transform: perspective(1200px) rotateY(-8deg) rotateX(4deg);
+  transition: 0.5s ease;
+}
+
+.glass-dashboard:hover {
+  transform: perspective(1200px) rotateY(0deg) rotateX(0deg) scale(1.05);
+}
+
+.dashboard-header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red { background: #ef4444; }
+.yellow { background: #facc15; }
+.green { background: #22c55e; }
+
+.dashboard-content {
+  display: grid;
+  gap: 15px;
+}
+
+
+.dashboard-card h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #273a54;   /* Dark Slate */
+  margin-bottom: 6px;
+}
+
+.dashboard-card span {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  
+}
+.dashboard-card {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.dashboard-card h4 {
+  font-size: 14px;
+  color: #3d4b5e;
+  margin-bottom: 5px;
+}
+
+.dashboard-card span {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.dashboard-card.full {
+  grid-column: span 1;
+}
+
+.fake-bar {
+  height: 8px;
+  background: linear-gradient(90deg, #10b981, #2563eb);
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+}

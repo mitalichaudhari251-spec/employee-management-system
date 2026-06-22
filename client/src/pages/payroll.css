@@ -1,0 +1,227 @@
+/* ===========================
+   PAGE BACKGROUND
+=========================== */
+.payroll-page {
+  padding: 50px;
+  margin-top: 70px;
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+.payroll-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 45px;
+}
+
+.payroll-header h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+}
+
+.payroll-header p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.payroll-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ===========================
+   MONTH SELECT
+=========================== */
+.month-select {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #1e293b;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ===========================
+   PRIMARY BUTTON
+=========================== */
+.primary-btn {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #334155;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   STATS SECTION
+=========================== */
+.payroll-stats {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 30px 35px;
+  border-radius: 14px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.stat-card h4 {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+/* ===========================
+   TABLE CONTAINER
+=========================== */
+.payroll-table-container {
+  background: white;
+  border-radius: 14px;
+  padding: 35px;
+  border: 1px solid #e2e8f0;
+}
+
+/* ===========================
+   TABLE TOOLBAR
+=========================== */
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.table-header input {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #0f172a;
+  width: 260px;
+}
+
+.table-header input:focus {
+  border-color: #1e293b;
+  outline: none;
+}
+
+.export-btn {
+  padding: 9px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.export-btn:hover {
+  background: #334155;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+.payroll-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.payroll-table th {
+  text-align: left;
+  padding: 14px 0;
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+  text-transform: uppercase;
+}
+
+.payroll-table td {
+  padding: 16px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.payroll-table tbody tr:hover td {
+  background: #f1f5f9;
+}
+
+/* ===========================
+   STATUS BADGES
+=========================== */
+.badge {
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge.paid {
+  background: rgba(16, 185, 129, 0.12);
+  color: #059669;
+}
+
+.badge.pending {
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+}
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+.action-btn {
+  padding: 7px 16px;
+  border-radius: 6px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+

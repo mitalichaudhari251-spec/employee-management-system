@@ -1,0 +1,60 @@
+.attendance-container {
+  padding: 40px;
+  margin-top: 70px;
+  background: #f1f5f9;
+  min-height: 100vh;
+  
+}
+
+.attendance-summary {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 14px;
+  text-align: left;
+}
+
+.attendance-table th {
+  background: #f8fafc;
+}
+
+.present {
+  color: green;
+  font-weight: 600;
+}
+
+.absent {
+  color: red;
+  font-weight: 600;
+}
+
+.present-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.absent-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
